@@ -1,0 +1,11 @@
+== App lifecycle log (simulated) ==
+CREATED    -> Activity created; setup runs once.
+STARTED    -> Screen is becoming visible.
+RESUMED    -> In the foreground and the user can interact with it.
+PAUSED     -> Partly visible or losing focus (e.g. a dialog or the user switching apps).
+STOPPED    -> Not visible anymore (e.g. user went to the home screen).
+STARTED    -> Screen is becoming visible.
+RESUMED    -> In the foreground and the user can interact with it.
+PAUSED     -> Partly visible or losing focus (e.g. a dialog or the user switching apps).
+STOPPED    -> Not visible anymore (e.g. user went to the home screen).
+DESTROYED  -> Removed from memory (e.g. app closed).
